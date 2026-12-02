@@ -3,6 +3,7 @@
 import { ArrowRight } from "lucide-react";
 import { Language, translations } from "./translations";
 import { HeroDashboardMock } from "./HeroDashboardMock";
+import { REGISTER_URL } from "./appLinks";
 
 export function HeroSection({ language }: { language: Language }) {
   const t = translations[language].hero;
@@ -35,7 +36,7 @@ export function HeroSection({ language }: { language: Language }) {
         {/* CTA Button */}
         <div className="mt-10 flex flex-wrap gap-6 items-center animate-on-scroll animate">
           <a
-            href="/login"
+            href={REGISTER_URL}
             className="group isolate inline-flex cursor-pointer overflow-hidden transition-all duration-300 hover:scale-105 hover:shadow-[0_0_50px_10px_rgba(249,115,22,0.45)] bg-gradient-to-b from-white/20 via-white/0 to-white/5 rounded-full relative shadow-[0_0_25px_rgba(249,115,22,0.3),0_8px_40px_rgba(249,115,22,0.15)]"
           >
             <div className="absolute inset-0 overflow-hidden rounded-full">

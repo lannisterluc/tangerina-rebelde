@@ -1,6 +1,7 @@
 "use client";
 
 import { ArrowRight, CheckCircle2 } from "lucide-react";
+import { REGISTER_URL } from "./appLinks";
 
 export function PricingSection() {
   return (
@@ -16,7 +17,7 @@ export function PricingSection() {
           </p>
 
           <a
-            href="/login"
+            href={REGISTER_URL}
             className="group isolate inline-flex cursor-pointer overflow-hidden transition-all duration-300 hover:scale-105 hover:shadow-[0_0_30px_6px_rgba(249,115,22,0.4)] bg-gradient-to-b from-white/10 via-white/0 to-white/5 rounded-full relative shadow-[0_0_15px_rgba(249,115,22,0.25)] mb-12 w-fit"
           >
             <div className="absolute inset-0 overflow-hidden rounded-full">

@@ -3,6 +3,7 @@
 import { useState, useEffect, useRef } from "react";
 import { ChevronDown, ArrowRight } from "lucide-react";
 import { Language, translations } from "./translations";
+import { LOGIN_URL, REGISTER_URL } from "./appLinks";
 
 interface NavbarProps {
   language: Language;
@@ -99,7 +100,7 @@ export function Navbar({ language, setLanguage }: NavbarProps) {
 
         {/* Login Link */}
         <a
-          href="/login"
+          href={LOGIN_URL}
           className="text-sm font-medium px-5 py-2 rounded-full border border-white/10 hover:border-white/30 hover:text-white transition-all text-neutral-300"
         >
           {t.login}
@@ -107,7 +108,7 @@ export function Navbar({ language, setLanguage }: NavbarProps) {
 
         {/* Glowing Sign Up Button */}
         <a
-          href="/login"
+          href={REGISTER_URL}
           className="group isolate inline-flex cursor-pointer overflow-hidden transition-all duration-300 hover:scale-105 hover:shadow-[0_0_30px_6px_rgba(249,115,22,0.4)] bg-gradient-to-b from-white/10 via-white/0 to-white/5 rounded-full relative shadow-[0_0_15px_rgba(249,115,22,0.25)]"
         >
           <div className="absolute inset-0 overflow-hidden rounded-full">
